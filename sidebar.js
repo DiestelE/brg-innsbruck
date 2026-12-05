@@ -16,4 +16,3 @@ document.querySelectorAll('.dropdown-button').forEach(btn => {
     if (!warOffen) menu.classList.add('show');
   });
 });
-});
