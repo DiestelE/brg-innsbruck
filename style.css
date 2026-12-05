@@ -111,3 +111,4 @@ body {
 
 #toggle-button { background: none; border: none; cursor: pointer; }
 #seitenleiste.zu #toggle-button svg { transform: rotate(180deg); }
+#seitenleiste.zu .dropdown-button svg:last-child { display: none; }
