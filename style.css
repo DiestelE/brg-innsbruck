@@ -41,11 +41,14 @@ body {
   width: 250px;
   padding: 5px 1em;
   background-color: var(--karte);
-  border-right: 6px solid var(--akzentfarbe);
   position: sticky;
   top: 0;
   align-self: start;
   border-radius: 0px 0px 50px 0px;
+}
+.sidebar-body {
+  border-right: 6px solid var(--akzentfarbe);
+  height: 90%;
 }
 #seitenleiste ul {
   list-style: none;
@@ -188,7 +191,8 @@ body {
   grid-row: 1 / span 2;
 }
 main {
-  grid-column: 2;
+  grid-column: 2;  top: 0;
+
   grid-row: 2;
   padding: 1.5em;
 }
