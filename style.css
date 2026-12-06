@@ -58,10 +58,10 @@ body {
   }
 } 
 #seitenleiste ul li.active a {
-  color: var(--hauptfarbe-hover);
+  color: var(--hauptfarbe);
 
   svg {
-    fill: var(--hauptfarbe-hover);
+    fill: var(--hauptfarbe);
   }
 }
 #seitenleiste a, #seitenleiste .dropdown-button, #seitenleiste .logo{
@@ -112,3 +112,19 @@ body {
 #toggle-button { background: none; border: none; cursor: pointer; }
 #seitenleiste.zu #toggle-button svg { transform: rotate(180deg); }
 #seitenleiste.zu .dropdown-button svg:last-child { display: none; }
+
+#topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.topbar-links {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+}
+.topbar-logo img {
+  height: 32px;
+  width: auto;
+  display: block;
+}
