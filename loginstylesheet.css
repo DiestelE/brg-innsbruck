@@ -10,6 +10,8 @@
   --fehler: #f87171;
   --erfolg: #4ade80;
   --akzentfarbe: #4c1d95;
+  --akzent-hover: #6d28d9;
+  --akzent-hell: #a78bfa;
 }
 @font-face {
   font-family: "Varela";
@@ -32,16 +34,19 @@ html{
 body{
   min-height: 100vh;
   background-color: var(--hintergrund);
-  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
 }
 .wrapper{
   box-sizing: border-box;
   background-color: var(--karte);
-  border-right: 1px solid var(--rahmen);
-  height: 100vh;
-  width: max(40%, 600px);
-  padding: 10px;
-  border-radius: 0 20px 20px 0;
+  border: 1px solid var(--rahmen);
+  width: min(500px, 100%);
+  padding: 40px 20px;
+  border-radius: 20px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -75,8 +80,8 @@ form label{
   flex-shrink: 0;
   height: 50px;
   width: 50px;
-  background-color: var(--hauptfarbe);
-  color: var(--hintergrund);
+  background-color: var(--akzentfarbe);
+  color: var(--text);
   border-radius: 10px 0 0 10px;
   display: flex;
   justify-content: center;
@@ -86,7 +91,7 @@ form label{
   transition: 150ms ease;
 }
 form label svg{
-  fill: var(--hintergrund);
+  fill: var(--text);
 }
 form input{
   box-sizing: border-box;
@@ -103,14 +108,14 @@ form input{
   transition: 150ms ease;
 }
 form input:hover{
-  border-color: var(--hauptfarbe);
+  border-color: var(--akzentfarbe);
 }
 form input:focus{
   outline: none;
-  border-color: var(--hauptfarbe-hover);
+  border-color: var(--akzent-hover);
 }
 div:has(input:focus) > label{
-  background-color: var(--hauptfarbe-hover);
+  background-color: var(--akzent-hover);
 }
 form input::placeholder{
   color: var(--text-leise);
@@ -120,8 +125,8 @@ form button{
   border: none;
   border-radius: 1000px;
   padding: .85em 4em;
-  background-color: var(--hauptfarbe);
-  color: var(--hintergrund);
+  background-color: var(--akzentfarbe);
+  color: var(--text);
   font: inherit;
   font-weight: 600;
   text-transform: uppercase;
@@ -131,20 +136,14 @@ form button{
 form button:hover,
 form button:focus{
   outline: none;
-  background-color: var(--hauptfarbe-hover);
+  background-color: var(--akzent-hover);
 }
 a{
   text-decoration: none;
-  color: var(--hauptfarbe);
+  color: var(--akzent-hell);
 }
 a:hover{
   text-decoration: underline;
-}
-@media(max-width: 1100px){
-  .wrapper{
-    width: min(600px, 100%);
-    border-radius: 0;
-  }
 }
 form div.incorrect label{
   background-color: var(--fehler);
