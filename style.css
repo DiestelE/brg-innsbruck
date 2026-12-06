@@ -42,7 +42,7 @@ body {
   padding: 5px 1em;
   background-color: var(--karte);
   border-right: 1px solid var(--rahmen);
-
+  padding-right: 4px solid var(--akzentfarbe);
   position: sticky;
   top: 0;
   align-self: start;
@@ -128,7 +128,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;   /* Items links, Logo rechts */
-
+  padding-bottom: 4px solid var(--akzentfarbe);
   height: 64px;
   box-sizing: border-box;
   padding: 0 1.5em;
