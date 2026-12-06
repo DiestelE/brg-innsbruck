@@ -151,3 +151,15 @@ form div.incorrect label{
 form div.incorrect input{
   border-color: var(--fehler);
 }
+.sidebar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: -20px; 
+  width: 20px;
+  height: 20px;
+  border-top: 2px solid var(--akzentfarbe);
+  border-left: 2px solid var(--akzentfarbe);
+  border-top-left-radius: 20px;
+  background: transparent;
+}
