@@ -1,3 +1,20 @@
+
+:root{
+  --accent-color: #8672FF;
+  --base-color: white;
+  --text-color: #2E2B41;
+  --input-color: #F3F0FF;
+  --hintergrund: #0f1419;
+  --karte: #1a212b;
+  --rahmen: #2d3748;
+  --text: #e6e9ed;
+  --text-leise: #9aa5b1;
+  --hauptfarbe: #60a5fa;
+  --hauptfarbe-hover: #2a3441;
+  --fehler: #f87171;
+  --erfolg: #4ade80;
+  --akzentfarbe: #4c1d95;
+}
 @font-face {
   font-family: "Varela";
  src: url("varela-v17-latin-regular.woff2") format("woff2");
@@ -5,51 +22,43 @@
   font-style: normal;
   font-display: swap;
 }
-:root {
-  color-scheme: dark;
-  --hintergrund: #0f1419;
-  --karte: #1a212b;
-  --rahmen: #2d3748;
-  --text: #e6e9ed;
-  --fehler: #f87171;
-  --erfolg: #4ade80;
-  --akzentfarbe: #4c1d95;
-}
-* {
+
+*{
   margin: 0;
   padding: 0;
 }
-html {
-  font-family: "Varela", sans-serif;
+html{
+  font-family: Poppins, Segoe UI, sans-serif;
   font-size: 12pt;
-  color: var(--text);
+  color: var(--text-color);
   text-align: center;
 }
-body {
+body{
   min-height: 100vh;
-  min-height: 100dvh;
   background-color: var(--hintergrund);
+  background-size: cover;
+  background-position: right;
   overflow: hidden;
 }
-.warpper{
+.wrapper{
   box-sizing: border-box;
-  background-color: var(--rahmen);
+  background-color: var(--base-color);
   height: 100vh;
   width: max(40%, 600px);
   padding: 10px;
-  border-radius: 20px 20px 20px 20px;
-  box-shadow: 0px 0px 20px var(--karte);
+  border-radius: 0 20px 20px 0;
   display: flex;
   flex-direction: column;
+  align-items: center;
   justify-content: center;
 }
-h1 {
+h1{
   font-size: 3rem;
   font-weight: 900;
   text-transform: uppercase;
 }
-form {
-  width: min(400px,100%);
+form{
+  width: min(400px, 100%);
   margin-top: 20px;
   margin-bottom: 50px;
   display: flex;
@@ -60,16 +69,16 @@ form {
 form > div{
   width: 100%;
   display: flex;
-  align-items: flex-start;
+  justify-content: center;
 }
 form label{
   flex-shrink: 0;
   height: 50px;
   width: 50px;
-  background-color: var(--akzentfarbe);
-  fill: var(--text);
-  color: var(--text);
-  border-radius: 10px 10px 10px 10px;
+  background-color: var(--accent-color);
+  fill: var(--base-color);
+  color: var(--base-color);
+  border-radius: 10px 0 0 10px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -77,69 +86,70 @@ form label{
   font-weight: 500;
 }
 form input{
- box-sizing: border-box;
-flex-grow: 1;
-min-width: 0;
-height: 50px;
-padding: 1em;
-font: inherit;
-border-radius: 10px 10px 10px 10px;
-border: 2px solid var(--karte);
-background-color: var(--karte);
-transition: 100ms ease;
+  box-sizing: border-box;
+  flex-grow: 1;
+  min-width: 0;
+  height: 50px;
+  padding: 1em;
+  font: inherit;
+  border-radius: 0 10px 10px 0;
+  border: 2px solid var(--input-color);
+  border-left: none;
+  background-color: var(--input-color);
+  transition: 150ms ease;
 }
 form input:hover{
-  border: 2px solid var(--akzentfarbe);
+  border-color: var(--accent-color);
 }
 form input:focus{
   outline: none;
-  border: 2px solid var(--text);
+  border-color: var(--text-color);
 }
 div:has(input:focus) > label{
-  background-color: var(--text);
+  background-color: var(--text-color);
+}
+form input::placeholder{
+  color: var(--text-color);
 }
 form button{
-margin-top: 10px;
-border: 0.85rem;
-border-radius: 0.85rem;
-padding: 0.85rem 4rem;
-background-color: var(--akzentfarbe);
-color: var(--text);
-font: inherit;
-font-weight: 600;
-text-transform: uppercase;
-cursor: pointer;
+  margin-top: 10px;
+  border: none;
+  border-radius: 1000px;
+  padding: .85em 4em;
+  background-color: var(--accent-color);
+  color: var(--base-color);
+  font: inherit;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 150ms ease;
 }
 form button:hover{
-  background-color: var(--text); 600px;
-  padding: 10px;
-  border-radius: 20px 20px 20px 20px;
-  box-shadow: 0px 0px 20px var(--karte);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  background-color: var(--text-color);
 }
-h1 {
-form button:focus
+form button:focus{
   outline: none;
-  background-color: var(--text);
+  background-color: var(--text-color);
 }
 a{
-  color: var(--akzentfarbe);
   text-decoration: none;
+  color: var(--accent-color);
 }
 a:hover{
   text-decoration: underline;
 }
-@media(max-width: 768px){
-  .warpper{
-   width: min(100%, 400px);
-  border-radius: 0;
+@media(max-width: 1100px){
+  .wrapper{
+    width: min(600px, 100%);
+    border-radius: 0;
   }
 }
-  form div.incorrect label{
-    color: var(--fehler);
-  }
-  form div.incorrect input{
-    border: 2px solid var(--fehler);
-  }
+form div.incorrect label{
+  background-color: #f06272;
+}
+form div.incorrect input{
+  border-color: #f06272;
+}
+#error-message{
+  color:#f06272;
+}
