@@ -47,8 +47,8 @@ body {
   border-radius: 0px 0px 50px 0px;
   background-image: linear-gradient(
     to bottom,
-    transparent 64px,
-    var(--akzentfarbe) 64px
+    transparent 60px,
+    var(--akzentfarbe) 60px
   );
   background-repeat: no-repeat;
   background-position: right top;
