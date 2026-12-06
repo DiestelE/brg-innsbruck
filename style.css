@@ -169,10 +169,12 @@ body {
 .topbar-button:hover { background-color: var(--hauptfarbe-hover);
 }
 
-.logo img {
-  height: 32px;
-  width: auto;
-  display: block;
+body {
+  grid-template-rows: auto 1fr;
+}
+#seitenleiste {
+  grid-column: 1;
+  grid-row: 1 / span 2;
 }
 main {
   grid-column: 2;
