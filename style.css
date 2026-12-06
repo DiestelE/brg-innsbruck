@@ -113,18 +113,44 @@ body {
 #seitenleiste.zu #toggle-button svg { transform: rotate(180deg); }
 #seitenleiste.zu .dropdown-button svg:last-child { display: none; }
 
+:root {
+  --karte-hell: #222b37;   /* heller als die Seitenleiste (#1a212b) */
+}
+
 #topbar {
+  grid-column: 2;
+  grid-row: 1;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-between;   /* Items links, Logo rechts */
+
+  height: 64px;
+  box-sizing: border-box;
+  padding: 0 1.5em;
+  background-color: var(--karte-hell);
+  border-bottom: 1px solid var(--rahmen);
 }
 .topbar-links {
   display: flex;
-  gap: 1em;
   align-items: center;
+  gap: 1.5em;
+}
+.topbar-links a {
+  color: var(--text);
+  text-decoration: none;
+}
+.topbar-links a:hover {
+  color: var(--hauptfarbe);
 }
 .topbar-logo img {
-  height: 32px;
+  height: 40px;
   width: auto;
   display: block;
+  background: #fff;        /* wegen dem weißen PNG-Hintergrund */
+  border-radius: .5em;
+  padding: 3px;
 }
