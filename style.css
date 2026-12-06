@@ -48,7 +48,8 @@ body {
 }
 .sidebar-body {
   border-right: 6px solid var(--akzentfarbe);
-  height: 90%;
+  /* Zieht von den 100vh der Gesamthöhe den oberen Bereich (ca. 114px) ab */
+  height: calc(100vh - 114px);
 }
 #seitenleiste ul {
   list-style: none;
