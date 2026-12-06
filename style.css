@@ -150,13 +150,27 @@ body {
   height: 40px;
   width: auto;
   display: block;
-  background: #fff;        /* wegen dem weißen PNG-Hintergrund */
+  background: #fff;
   border-radius: .5em;
   padding: 3px;
 }
+.topbar-button {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  padding: .85em;
+  border-radius: .5em;
+  text-decoration: none;
+  color: var(--text);
+  margin-left: auto; 
+}
+.topbar-button svg { fill: var(--text); flex-shrink: 0; }
+.topbar-button:hover { background-color: var(--hauptfarbe-hover);
+}
+
 @media (max-width: 768px) {
   body {
-    grid-template-columns: 1fr;   /* nur eine Spalte */
+    grid-template-columns: 1fr;
   }
   #seitenleiste {
     width: 100%;
