@@ -133,7 +133,18 @@ body {
   box-sizing: border-box;
   padding: 0 1.5em;
   background-color: var(--karte-hell);
-  border-radius: 0px 0px 50px 50px;
+  border-radius: 0px 0px 50px 0px;
+}
+
+#topbar::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 100%;              
+  width: 50px;
+  height: 50px;
+  background: radial-gradient(circle at 100% 100%, transparent 50px, var(--akzentfarbe) 50px);
+  pointer-events: none;
 }
 .topbar-links {
   display: flex;
@@ -182,7 +193,7 @@ main {
   padding: 1.5em;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 768px){
   body {
     grid-template-columns: 1fr;
     grid-template-rows: auto auto 1fr;
@@ -190,6 +201,10 @@ main {
   #topbar {
     grid-column: 1;
     grid-row: 1;
+     border-radius: 0 0 50px 50px;
+  }
+  #topbar::before {
+    display: none;
   }
   #seitenleiste {
     grid-row: 2;
@@ -204,5 +219,4 @@ main {
   main {
     grid-column: 1;
     grid-row: 3;
-  }
-}
+  } }
