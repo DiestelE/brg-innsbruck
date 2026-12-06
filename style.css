@@ -154,3 +154,22 @@ body {
   border-radius: .5em;
   padding: 3px;
 }
+@media (max-width: 768px) {
+  body {
+    grid-template-columns: 1fr;   /* nur eine Spalte */
+  }
+  #seitenleiste {
+    width: 100%;
+    height: auto;
+    position: static;
+    grid-row: auto;
+    border-right: none;
+    border-bottom: 1px solid var(--rahmen);
+  }
+  #topbar {
+    grid-column: 1;
+  }
+  main {
+    grid-column: 1;
+  }
+}
