@@ -45,7 +45,7 @@ body {
   position: sticky;
   top: 0;
   align-self: start;
-  border-radius: 0px 20px 20px 0px;
+  border-radius: 0px 0px 50px 0px;
 }
 #seitenleiste ul {
   list-style: none;
@@ -133,7 +133,7 @@ body {
   box-sizing: border-box;
   padding: 0 1.5em;
   background-color: var(--karte-hell);
-  border-radius: 0px 0px 20px 20px;
+  border-radius: 0px 0px 50px 50px;
 }
 .topbar-links {
   display: flex;
