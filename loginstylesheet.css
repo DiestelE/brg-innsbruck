@@ -35,7 +35,7 @@ body {
   box-sizing: border-box;
   background-color: var(--rahmen);
   height: 100vh;
-  width: max(40%, 600px)
+  width: max(40%, 600px);
   padding: 10px;
   border-radius: 20px 20px 20px 20px;
   box-shadow: 0px 0px 20px var(--karte);
@@ -102,7 +102,7 @@ form button{
 margin-top: 10px;
 border: 0.85rem;
 border-radius: 0.85rem;
-padding 0.85rem 4rem;
+padding: 0.85rem 4rem;
 background-color: var(--akzentfarbe);
 color: var(--text);
 font: inherit;
@@ -111,9 +111,16 @@ text-transform: uppercase;
 cursor: pointer;
 }
 form button:hover{
-  background-color: var(--text);
+  background-color: var(--text); 600px;
+  padding: 10px;
+  border-radius: 20px 20px 20px 20px;
+  box-shadow: 0px 0px 20px var(--karte);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
-form button:focus{
+h1 {
+form button:focus
   outline: none;
   background-color: var(--text);
 }
@@ -130,3 +137,9 @@ a:hover{
   border-radius: 0;
   }
 }
+  form div.incorrect label{
+    color: var(--fehler);
+  }
+  form div.incorrect input{
+    border: 2px solid var(--fehler);
+  }
