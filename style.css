@@ -45,6 +45,15 @@ body {
   top: 0;
   align-self: start;
   border-radius: 0px 0px 50px 0px;
+  background-image: linear-gradient(
+    to bottom,
+    transparent 114px,
+    var(--akzentfarbe) 114px
+  );
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-size: 6px 100%;
+  border-right: none;
 }
 .sidebar-body {
   border-right: 6px solid var(--akzentfarbe);
